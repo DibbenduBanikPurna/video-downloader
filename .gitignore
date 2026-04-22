@@ -1,0 +1,15 @@
+node_modules/
+.env
+.env.*
+!.env.example
+
+# Local test artifacts
+check-audio.bin
+check-video.bin
+user-test-audio.bin
+tmp-downloads/
+
+# OS/editor
+.DS_Store
+Thumbs.db
+.vscode/*.log

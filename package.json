@@ -1,0 +1,23 @@
+{
+  "name": "youtube-audiodownload",
+  "version": "1.0.0",
+  "description": "Web app to download audio from a YouTube URL",
+  "main": "server.js",
+  "scripts": {
+    "start": "node server.js",
+    "dev": "node --watch server.js"
+  },
+  "keywords": [
+    "youtube",
+    "audio",
+    "download",
+    "express"
+  ],
+  "author": "",
+  "license": "MIT",
+  "dependencies": {
+    "express": "^4.21.2",
+    "sanitize-filename": "^1.6.3",
+    "yt-dlp-exec": "^1.0.2"
+  }
+}

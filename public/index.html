@@ -1,0 +1,70 @@
+<!doctype html>
+<html lang="en">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <title>YouTube AudioDownload</title>
+    <link rel="preconnect" href="https://fonts.googleapis.com" />
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+    <link
+      href="https://fonts.googleapis.com/css2?family=Space+Grotesk:wght@400;500;700&family=Sora:wght@600;700&display=swap"
+      rel="stylesheet"
+    />
+    <link rel="stylesheet" href="styles.css" />
+  </head>
+  <body>
+    <main class="shell">
+      <section class="card">
+        <p class="eyebrow">Fast Web Audio Grabber</p>
+        <h1>YouTube AudioDownload</h1>
+        <p class="subtitle">
+          Paste a YouTube link and download the best available audio track.
+        </p>
+
+        <form id="downloadForm" class="download-form">
+          <label for="urlInput">YouTube URL</label>
+          <input
+            id="urlInput"
+            name="url"
+            type="url"
+            placeholder="https://www.youtube.com/watch?v=..."
+            required
+          />
+
+          <div class="options-grid">
+            <div>
+              <label for="modeSelect">Format Type</label>
+              <select id="modeSelect" name="mode">
+                <option value="audio" selected>Audio</option>
+                <option value="video">Video</option>
+              </select>
+            </div>
+
+            <div>
+              <label for="qualitySelect">Quality / Resolution</label>
+              <select id="qualitySelect" name="quality"></select>
+            </div>
+          </div>
+
+          <button id="submitBtn" type="submit">Download Audio</button>
+        </form>
+
+        <div id="loading" class="loading hidden" aria-live="polite">
+          <div class="spinner" aria-hidden="true"></div>
+          <div>
+            <p class="loading-title">Preparing your file...</p>
+            <p class="loading-sub">
+              This may take a few seconds for large videos.
+            </p>
+          </div>
+        </div>
+
+        <p id="status" class="status" aria-live="polite"></p>
+      </section>
+      <div class="bg-shape bg-one"></div>
+      <div class="bg-shape bg-two"></div>
+    </main>
+
+    <script src="app.js"></script>
+  </body>
+</html>
